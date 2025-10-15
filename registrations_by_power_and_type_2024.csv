@@ -1,0 +1,34 @@
+vehicle_type,power_source,registrations
+Passenger vehicles,Petrol,12672447
+Passenger vehicles,Diesel,2286015
+Passenger vehicles,HEV,479289
+Campervans,Petrol,39098
+Campervans,Diesel,57563
+Campervans,HEV,112
+Light commercial vehicles,Petrol,916608
+Light commercial vehicles,Diesel,3098706
+Light commercial vehicles,HEV,1464
+Light rigid trucks,Petrol,4996
+Light rigid trucks,Diesel,227268
+Light rigid trucks,HEV,180
+Heavy rigid trucks,Petrol,9934
+Heavy rigid trucks,Diesel,385440
+Heavy rigid trucks,HEV,282
+Articulated trucks,Petrol,932
+Articulated trucks,Diesel,123178
+Articulated trucks,HEV,3
+Non-freight-carrying vehicles,Petrol,2506
+Non-freight-carrying vehicles,Diesel,35435
+Non-freight-carrying vehicles,HEV,18
+Light buses,Petrol,11691
+Light buses,Diesel,39328
+Light buses,HEV,0
+Heavy buses,Petrol,872
+Heavy buses,Diesel,45380
+Heavy buses,HEV,24
+Motorcycles,Petrol,963341
+Motorcycles,Diesel,5
+Motorcycles,HEV,16
+Total motor vehicles,Petrol,14622425
+Total motor vehicles,Diesel,6298318
+Total motor vehicles,HEV,481388

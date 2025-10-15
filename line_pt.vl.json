@@ -1,0 +1,69 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 800,
+  "height": 350,
+  "data": {
+    "url": "pt_patronage_2019_2024.csv"
+  },
+  "transform": [
+    {
+      "filter": "datum.mode == 'Bus' || datum.mode == 'Train' || datum.mode == 'Tram'"
+    }
+  ],
+  "mark": {
+    "type": "line",
+    "point": true
+  },
+  "encoding": {
+    "x": {
+      "field": "year",
+      "type": "ordinal",
+      "title": "Year",
+      "sort": "ascending"
+    },
+    "y": {
+      "field": "boardings",
+      "type": "quantitative",
+      "title": "Boardings"
+    },
+    "color": {
+      "field": "mode",
+      "type": "nominal",
+      "title": "Mode",
+      "scale": {
+        "domain": [
+          "Bus",
+          "Train",
+          "Tram"
+        ],
+        "range": [
+          "#f28e2c",
+          "#1f77b4",
+          "#2ca02c"
+        ]
+      }
+    },
+    "tooltip": [
+      {
+        "field": "year",
+        "type": "ordinal",
+        "title": "Year"
+      },
+      {
+        "field": "mode",
+        "type": "nominal",
+        "title": "Mode"
+      },
+      {
+        "field": "boardings",
+        "type": "quantitative",
+        "title": "Boardings",
+        "format": ","
+      }
+    ]
+  },
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  }
+}

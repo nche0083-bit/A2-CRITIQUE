@@ -1,0 +1,52 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 600,
+  "height": 350,
+  "title": {
+    "text": "Victoria \u2014 Vehicles vs Public Transport (2024)",
+    "anchor": "start"
+  },
+  "data": {
+    "url": "vic_vehicle_vs_pt_2024.csv"
+  },
+  "mark": {
+    "type": "bar"
+  },
+  "encoding": {
+    "x": {
+      "field": "category",
+      "type": "nominal",
+      "title": "",
+      "axis": {
+        "labelExpr": "datum.label == 'Public Transport (boardings, 2024 total)' ? 'Public Transportation' : datum.label"
+      }
+    },
+    "y": {
+      "field": "value",
+      "type": "quantitative",
+      "title": "Count"
+    },
+    "color": {
+      "field": "category",
+      "type": "nominal",
+      "legend": null,
+      "scale": {
+        "range": [
+          "#4c78a8",
+          "#59a14f"
+        ]
+      }
+    },
+    "tooltip": [
+      {
+        "field": "value",
+        "title": "Value",
+        "format": ","
+      }
+    ]
+  },
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  }
+}

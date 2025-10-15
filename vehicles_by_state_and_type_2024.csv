@@ -1,0 +1,89 @@
+vehicle_type,state_name,registrations
+Passenger vehicles,New South Wales,4627706
+Passenger vehicles,Victoria,4162325
+Passenger vehicles,Queensland,3214758
+Passenger vehicles,South Australia,1193637
+Passenger vehicles,Western Australia,1767625
+Passenger vehicles,Tasmania,356472
+Passenger vehicles,Northern Territory,99453
+Passenger vehicles,Australian Capital Territory,277876
+Campervans,New South Wales,32088
+Campervans,Victoria,24805
+Campervans,Queensland,28171
+Campervans,South Australia,3801
+Campervans,Western Australia,1939
+Campervans,Tasmania,5885
+Campervans,Northern Territory,121
+Campervans,Australian Capital Territory,891
+Light commercial vehicles,New South Wales,1098468
+Light commercial vehicles,Victoria,900444
+Light commercial vehicles,Queensland,1074690
+Light commercial vehicles,South Australia,276916
+Light commercial vehicles,Western Australia,499284
+Light commercial vehicles,Tasmania,134984
+Light commercial vehicles,Northern Territory,51503
+Light commercial vehicles,Australian Capital Territory,40076
+Light rigid trucks,New South Wales,75090
+Light rigid trucks,Victoria,55655
+Light rigid trucks,Queensland,55065
+Light rigid trucks,South Australia,13360
+Light rigid trucks,Western Australia,24394
+Light rigid trucks,Tasmania,5182
+Light rigid trucks,Northern Territory,2349
+Light rigid trucks,Australian Capital Territory,2005
+Heavy rigid trucks,New South Wales,110418
+Heavy rigid trucks,Victoria,94582
+Heavy rigid trucks,Queensland,85324
+Heavy rigid trucks,South Australia,26639
+Heavy rigid trucks,Western Australia,62179
+Heavy rigid trucks,Tasmania,10869
+Heavy rigid trucks,Northern Territory,5080
+Heavy rigid trucks,Australian Capital Territory,1803
+Articulated trucks,New South Wales,28049
+Articulated trucks,Victoria,34927
+Articulated trucks,Queensland,26958
+Articulated trucks,South Australia,10532
+Articulated trucks,Western Australia,19886
+Articulated trucks,Tasmania,2378
+Articulated trucks,Northern Territory,1372
+Articulated trucks,Australian Capital Territory,194
+Non-freight-carrying vehicles,New South Wales,6831
+Non-freight-carrying vehicles,Victoria,11783
+Non-freight-carrying vehicles,Queensland,6594
+Non-freight-carrying vehicles,South Australia,3977
+Non-freight-carrying vehicles,Western Australia,7660
+Non-freight-carrying vehicles,Tasmania,1077
+Non-freight-carrying vehicles,Northern Territory,391
+Non-freight-carrying vehicles,Australian Capital Territory,182
+Light buses,New South Wales,12828
+Light buses,Victoria,10531
+Light buses,Queensland,12799
+Light buses,South Australia,3307
+Light buses,Western Australia,9008
+Light buses,Tasmania,1453
+Light buses,Northern Territory,1873
+Light buses,Australian Capital Territory,418
+Heavy buses,New South Wales,14529
+Heavy buses,Victoria,10085
+Heavy buses,Queensland,9699
+Heavy buses,South Australia,3222
+Heavy buses,Western Australia,7040
+Heavy buses,Tasmania,1663
+Heavy buses,Northern Territory,900
+Heavy buses,Australian Capital Territory,622
+Motorcycles,New South Wales,289690
+Motorcycles,Victoria,209583
+Motorcycles,Queensland,238511
+Motorcycles,South Australia,62264
+Motorcycles,Western Australia,129640
+Motorcycles,Tasmania,21177
+Motorcycles,Northern Territory,5634
+Motorcycles,Australian Capital Territory,13787
+Total motor vehicles,New South Wales,6295697
+Total motor vehicles,Victoria,5514720
+Total motor vehicles,Queensland,4752569
+Total motor vehicles,South Australia,1597655
+Total motor vehicles,Western Australia,2528655
+Total motor vehicles,Tasmania,541140
+Total motor vehicles,Northern Territory,168676
+Total motor vehicles,Australian Capital Territory,337854

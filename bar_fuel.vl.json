@@ -1,0 +1,69 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Three-bar comparison by power source with dropdown filter for vehicle type.",
+  "data": {
+    "url": "registrations_by_power_and_type_2024.csv"
+  },
+  "params": [
+    {
+      "name": "TypeSel",
+      "value": "Passenger vehicles",
+      "bind": {
+        "input": "select",
+        "options": [
+          "Articulated trucks",
+          "Campervans",
+          "Heavy buses",
+          "Heavy rigid trucks",
+          "Light buses",
+          "Light commercial vehicles",
+          "Light rigid trucks",
+          "Motorcycles",
+          "Non-freight-carrying vehicles",
+          "Passenger vehicles"
+        ],
+        "name": "Vehicle type: "
+      }
+    }
+  ],
+  "transform": [
+    {
+      "filter": "lower(datum.vehicle_type) == lower(TypeSel)"
+    }
+  ],
+  "mark": {
+    "type": "bar"
+  },
+  "encoding": {
+    "y": {
+      "field": "power_source",
+      "type": "nominal",
+      "title": "Fuel source",
+      "sort": [
+        "Petrol",
+        "Diesel",
+        "HEV"
+      ]
+    },
+    "x": {
+      "field": "registrations",
+      "type": "quantitative",
+      "title": "Registrations"
+    },
+    "color": {
+      "value": "#4c78a8"
+    }
+  },
+  "width": 600,
+  "height": 350,
+  "config": {
+    "view": {
+      "stroke": "#eeeeee",
+      "cornerRadius": 12
+    }
+  },
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  }
+}

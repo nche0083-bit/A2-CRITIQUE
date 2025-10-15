@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Public Transport vs Vehicle Use in Australia</title>
+  <script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+  <style>
+    :root{--bg-top:#eaf3ff;--bg-mid:#f7fbff;--ink:#0d0f14;--muted:#4a5568;--card:#ffffff;--stroke:#e6ecf2;--accent:#2563eb;--accent-2:#94a3b8;--gap:28px;--shadow:0 10px 30px rgba(2,12,27,0.08);}
+    body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial;color:var(--ink);background:linear-gradient(180deg,var(--bg-top) 0%, var(--bg-mid) 320px, #f9fbff 100%);}
+    .hero{max-width:1200px;margin:24px auto 18px;background:linear-gradient(180deg,#fff 0%,#f5faff 100%);border:1px solid var(--stroke);border-radius:20px;padding:36px 40px 28px;box-shadow:var(--shadow);position:relative;}
+    .hero h1{font-size:clamp(28px,4.5vw,56px);margin:0 0 6px;}
+    .hero p{margin:0;color:var(--muted);font-size:15px;}
+    .accent-bar{position:absolute;left:40px;right:40px;bottom:0;height:6px;background:var(--accent);border-bottom-left-radius:20px;border-bottom-right-radius:20px;}
+    .wrap{max-width:1200px;margin:16px auto 80px;padding:0 8px;}
+    .section{background:var(--card);border:1px solid var(--stroke);border-radius:18px;box-shadow:var(--shadow);margin-bottom:28px;overflow:hidden;position:relative;}
+    .section h2{font-size:20px;margin:18px 20px 10px;}
+    .content{display:grid;grid-template-columns:1.35fr .9fr;gap:var(--gap);align-items:start;padding:0 20px 18px;}
+    .content.reverse{grid-template-columns:.9fr 1.35fr;}
+    .vis{width:100%;min-height:300px;border:1px solid var(--stroke);border-radius:12px;padding:10px;background:#fff;}
+    .text{padding:6px 2px;color:var(--muted);line-height:1.5;font-size:15px;}
+    .text h3{font-size:16px;margin:0 0 6px;color:#111827;}
+    .source{margin-top:8px;font-size:12px;color:#6b7280;border-top:1px dashed var(--stroke);padding-top:8px;}
+    .section::before,.section::after{content:"";position:absolute;top:18px;bottom:18px;width:6px;background:radial-gradient(var(--accent-2) 1px, transparent 1px) 0 0/6px 10px;opacity:.6;}
+    .section::before{left:-10px;} .section::after{right:-10px;}
+    @media(max-width:980px){.content,.content.reverse{grid-template-columns:1fr;}}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <h1>Public Transport vs Motor Vehicle Use in Australia</h1>
+    <div class="accent-bar"></div>
+  </header>
+  <main class="wrap">
+    <section class="section">
+      <h2>Motor Vehicle Registrations by State (2024)</h2>
+      <div class="content">
+        <div id="v1" class="vis"></div>
+        <div class="text">
+          <h3>How to read</h3><p><em>Darker green</em> indicates a higher total number of registrations. Use the dropdown to switch <strong>vehicle type</strong>.</p>
+          <h3>Insights</h3><p>Amongst all states in Australia, the state with the most motor vehicles in Australia <strong>New South Wales</strong>.</p>
+          <p></p>On average, there were more vehicle regsitrations on the the east coast of Australia in comparison to the west coast of Australia. However this can likely be attributed to disparity in the population numbers between Australia's east and west coast.</p>
+          <div class="source">Source: BITRE, Road Vehicles Australia, 31 Jan 2024 (Table 1).</div>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <h2>Public Transport Patronage Over Time (Victoria)</h2>
+      <div class="content reverse">
+        <div class="text">
+          <h3>How to read</h3><p>Monthly boardings based of form of Public Transportation.</p>
+          <h3>Insights</h3><p>There is a clear dip in Public Transport patronage numbers between the years of 2020 to 2021. This was due to the global <strong>COVID-19 Pandemic</strong>, where Victorian's were subject to one of the worlds longest lockdown periods. As a result of this strict lockdown public movement was restricted heavily.</p>
+          <div class="source">Source: monthly_public_transport_patronage_by_mode.</div>
+        </div>
+        <div id="v2" class="vis"></div>
+      </div>
+    </section>
+    <section class="section">
+      <h2>Motor Vehicle Registrations by Fuel Source (2024)</h2>
+      <div class="content">
+        <div id="v3" class="vis"></div>
+        <div class="text">
+          <h3>How to read</h3><p>Three bars (Petrol, Diesel, HEV) for the selected vehicle type.</p>
+          <h3>Insights</h3><p>Apart from the vehicle type of <strong>passenger vehicles</strong>, which predominantily have a Petrol based fuel source, every other vehicle type's most used fuel source was used Diesel.</p>
+          <p>The HEV fuel source was only found to be used passenger vehicles.</p>
+          <div class="source">Source: BITRE, Table 4 (2024).</div>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <h2>Victoria: Vehicles vs Public Transport (2024)</h2>
+      <div class="content reverse">
+        <div class="text">
+          <h3>How to read</h3><p>Two vertical bars compare registered vehicles vs total PT boardings in 2024.</p>
+          <h3>Insights</h3><p>From the given bar chart, it is clear that there is a higher usage of public transportation such bus, train and tram, in comparison to vehicle usage.</p>
+          <div class="source">Sources: BITRE Table 1 (VIC); PT CSV.</div>
+        </div>
+        <div id="v4" class="vis"></div>
+      </div>
+    </section>
+  </main>
+  <script>
+    const opts = { actions:false };
+    vegaEmbed("#v1", "choropleth.vl.json", opts);
+    vegaEmbed("#v2", "line_pt.vl.json", opts);
+    vegaEmbed("#v3", "bar_fuel.vl.json", opts);
+    vegaEmbed("#v4", "col_vic_vs_pt.vl.json", opts);
+  </script>
+</body>
+</html>
